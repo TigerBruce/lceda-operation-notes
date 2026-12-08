@@ -1,0 +1,7 @@
+interface:
+  display_name: "LCEDA Pro Schematic Optimizer"
+  short_description: "优化嘉立创EDA专业原理图表达"
+  default_prompt: "Use $lceda-pro-schematic-optimizer to optimize an LCEDA Pro schematic with block-first layout, safe API operations, and netlist verification."
+
+policy:
+  allow_implicit_invocation: true
